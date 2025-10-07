@@ -1,0 +1,4 @@
+2025-10-03 23:33:04 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: ftp Password: admin [SUCCESS]
+2025-10-03 23:33:09 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: user Password: user [SUCCESS]
+2025-10-03 23:33:28 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: anonymous Password: admin [SUCCESS]
+2025-10-03 23:33:42 ACCOUNT FOUND: [ftp] Host: 192.168.56.102 User: msfadmin Password: msfadmin [SUCCESS]

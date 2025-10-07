@@ -1,0 +1,15 @@
+admin
+ftp
+user
+test
+guest
+anonymous
+root
+msfadmin
+administrator
+login
+default
+backup
+support
+webmaster
+nmsfadmin
